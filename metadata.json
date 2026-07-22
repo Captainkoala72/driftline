@@ -1,0 +1,5 @@
+{
+  "name": "DRIFTLINE — Distance-Powered Colony",
+  "description": "An idle colony game where real miles driven are the only engine. Mount the phone, start a drive, and watch your ship assemble itself. DeepSeek V4 invents new exotic resources and names your modules as you scale.",
+  "requestFramePermissions": ["geolocation"]
+}
